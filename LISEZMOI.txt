@@ -1,0 +1,22 @@
+MA 2ÈME ANNÉE AU SECONDAIRE — Application Windows (Microsoft Store) · version 3.0.0
+=====================================================================
+Ce dossier est une application web progressive (PWA) : elle fonctionne hors ligne,
+ne recueille aucune donnée et ne contient aucun code téléchargé.
+
+ÉTAPES POUR LA PUBLIER DANS LE MICROSOFT STORE
+1. Héberger ce dossier sur un site HTTPS (obligatoire pour une PWA).
+   Option gratuite : GitHub Pages (créer un dépôt, y déposer le contenu du dossier,
+   activer Pages). Vérifier que https://.../index.html s’ouvre.
+2. Créer un compte développeur dans Microsoft Partner Center (compte individuel).
+   Réserver le nom « Ma 2ème année au secondaire ».
+3. Aller sur https://www.pwabuilder.com, coller l’adresse HTTPS, choisir
+   « Package for stores » → Windows. Entrer les identifiants fournis par Partner Center
+   (Package ID, Publisher ID, Publisher display name). Télécharger le paquet .msixbundle.
+4. Dans Partner Center : nouvelle soumission → téléverser le paquet, remplir la fiche
+   (description, captures d’écran, catégorie Éducation, classification d’âge),
+   coller l’adresse de privacy.html comme politique de confidentialité, puis soumettre.
+   Microsoft signe le paquet : il s’installe normalement même avec le Contrôle
+   intelligent des applications (Smart App Control) activé.
+
+ESSAI LOCAL : ouvrir index.html dans Edge ou Chrome. (Le mode hors ligne ne s’active
+que lorsque le dossier est servi en HTTPS.)
